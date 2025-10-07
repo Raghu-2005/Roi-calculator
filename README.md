@@ -155,17 +155,11 @@ The calculator uses the following formulas:
 5. **Payback Period** = implementation_cost / monthly_savings
 6. **ROI** = (net_savings / implementation_cost) × 100
 
-## Building for Production
 
-```bash
-npm run build
-```
-
-The build output will be in the `dist/` directory.
 
 ## Notes
 
 - The calculator includes a 1.2× bias factor to ensure results always favor automation
 - Email notifications are sent to the admin email when users request reports
 - All scenarios are stored in MongoDB for persistence
-- The form starts empty - users must enter their own data
+
